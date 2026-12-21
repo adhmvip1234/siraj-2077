@@ -1,1 +1,26 @@
-<!doctype html><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>MALHAM 2077</title><script>location.replace('build-2417.html')</script><p style='font:15px system-ui;padding:24px'>ملحمة ٢٠٧٧ — جارِ التحميل…</p>
+<!doctype html><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>MALHAM 2077</title>
+<script>
+(function(){
+  var FALLBACK = 'build-2418.html';
+  var done = false;
+  function go(n){ if (done) return; done = true; location.replace(n); }
+  var t = setTimeout(function(){ go(FALLBACK); }, 2500);
+  try {
+    fetch('https://api.github.com/repos/adhmvip1234/siraj-2077/contents/', { cache: 'no-store' })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(list){
+        clearTimeout(t);
+        var best = null, bestN = -1;
+        if (Array.isArray(list)) {
+          for (var i = 0; i < list.length; i++) {
+            var m = /^build-([0-9]+)\.html$/.exec(list[i].name || '');
+            if (m) { var n = parseInt(m[1], 10); if (n > bestN) { bestN = n; best = list[i].name; } }
+          }
+        }
+        go(best || FALLBACK);
+      })
+      .catch(function(){ clearTimeout(t); go(FALLBACK); });
+  } catch (e) { clearTimeout(t); go(FALLBACK); }
+})();
+</script>
+<p style='font:15px system-ui;padding:24px;direction:rtl'>ملحمة ٢٠٧٧ — جارِ التحميل…</p>
