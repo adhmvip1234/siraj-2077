@@ -1,0 +1,71 @@
+MALHAM 2077 — Third-party 3D assets and attribution
+===================================================
+
+This game contains 3D models made by other people and used under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+The licence requires that the creator is credited. Keep the lines below
+in the game's credits screen and in the repository.
+
+Licence text: https://creativecommons.org/licenses/by/4.0/
+
+CHARACTERS
+----------
+1. "Private Investigator (Detective)" by Jungle Jim
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/private-investigator-detective-ed6e4288c1494fc383a23868200eb82a
+
+2. "S.W.A.T. Operator" by SpatialNeglect
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/swat-operator-9e82fabf26194896b5ad4a364d864eab
+   Additional credits for this model, as listed by its author:
+   clothing and tactical pieces by ErhanMatur, Bzovius, SrGeneroso,
+   shedmon, Albin and Mayess; M4 carbine by bobeer (CC BY 4.0).
+
+3. "Police Man from the U.S.A. (T-pose rig mixamo)" by ustoopia
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/police-man-from-the-usa-t-pose-rig-mixamo-c6d330c59f6c41eea41c71e00e39334b
+
+4. "Human 3D model scanned with iPhone X" by in3D
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/human-3d-model-scanned-with-iphone-x-73e467dfc8a04914bb314a9410077858
+
+5. "Cool Man" by ardhanaputra
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/cool-man-ad14b71697dd4ea7836c1f06c75e5f72
+
+6. "Sophia Animated 003 - Animated 3D Woman" by Renderpeople
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/sophia-animated-003-animated-3d-woman-dc448c3be0e74f96a55fb475a13433cf
+
+VEHICLES
+--------
+7. "2017 Skoda Superb" by BHP3D
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/2017-skoda-superb-2da5059c3068448b9541eafb930a45a0
+
+8. "2018 Ford Everest/Endeavour" by BHP3D
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/2018-ford-everestendeavour-a6681649d203483c95239c4b73157697
+
+9. "Police car" by SpatialNeglect
+   Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Source: https://sketchfab.com/3d-models/police-car-9166b13b6ae341f4bfc093edb71d74f4
+
+10. "Porsche 911 (930) Turbo 1975" by Lexyc16
+    Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+    Source: https://sketchfab.com/3d-models/porsche-911-930-turbo-1975-de1ffd344c41481892511f7fd332c136
+
+WEAPONS
+-------
+11. "Polygonal Modern Weapons Collection 1" by Aligned Games (Johannesnienaber)
+    Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+    Source: https://sketchfab.com/3d-models/polygonal-modern-weapons-collection-1-a35fc24f512e448ebed403beffe09c0d
+
+Suggested short line for the credits screen:
+3D models: Jungle Jim, SpatialNeglect, ustoopia, in3D, ardhanaputra,
+Renderpeople, BHP3D, Lexyc16, Aligned Games — licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+
+Note: this file covers only the models listed above. If a model is added
+or swapped later, add its title, author and licence line here before the
+build ships, because CC BY requires the credit to be visible.
